@@ -16,7 +16,7 @@ target "alpine" {
     "${REGISTRY}:${ZIG_VERSION}-alpine"
   ]
   args = {
-    BASE_IMAGE  = "alpine:3@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+    BASE_IMAGE  = "alpine:3@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc"
     ZIG_VERSION = "${ZIG_VERSION}"
   }
 }
@@ -30,7 +30,7 @@ target "chainguard" {
     "${REGISTRY}:${ZIG_VERSION}-chainguard"
   ]
   args = {
-    BASE_IMAGE  = "cgr.dev/chainguard/static:latest@sha256:599c3cd7597b84aa149c4282beecc8c6d4e1cb5c95dc8d982e70cd0a2a9147a2"
+    BASE_IMAGE  = "cgr.dev/chainguard/static:latest@sha256:9616212efb30553fb3426d2ce6dc82ff0c0199b209052683a76401331b654b80"
     ZIG_VERSION = "${ZIG_VERSION}"
   }
 }
