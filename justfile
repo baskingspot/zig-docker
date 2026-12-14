@@ -76,6 +76,7 @@ check-versions:
 [doc("Lint the Dockerfile, the bake file, Nix, Markdown, the workflows, and the justfile")]
 [group("lint")]
 lint:
+    baskingspot-lint .
     just check-versions
     hadolint Dockerfile
     docker buildx bake --print >/dev/null
