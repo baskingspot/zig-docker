@@ -8,7 +8,7 @@ Docker images for the Zig compiler. `Dockerfile` downloads Zig from `zig.basking
 
 ## Environment
 
-The flake is the tool contract. `nix develop` provides docker, hadolint, actionlint, zizmor, oxfmt, yq, and the base tools. The justfile is the command interface:
+The flake is the tool contract. Direnv loads the dev shell from `.envrc`, which provides docker, hadolint, actionlint, zizmor, oxfmt, yq, and the base tools. The shell is already in it, so run commands directly. For another directory's dev shell, use `direnv exec <dir> <command>`. The justfile is the command interface:
 
 ```
 just test

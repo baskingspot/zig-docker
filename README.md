@@ -39,7 +39,7 @@ The `downloader` stage fetches Zig from `zig.baskingspot.dev`, the org's pull-th
 just ci
 ```
 
-`nix develop` provides the toolchain. `just test` builds the images for the host architecture, loads them into the local docker daemon, and runs `zig version` inside each one. `just` lists the recipes.
+Direnv loads the dev shell. `just test` builds the images for the host architecture, loads them into the local docker daemon, and runs `zig version` inside each one. `just` lists the recipes.
 
 ## License
 
